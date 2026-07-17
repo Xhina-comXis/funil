@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>isaac — Simule sua Receita Garantida</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family:'Helvetica Neue', Arial, sans-serif; }
+  body { color:#16213a; }
+  .nav { display:flex; justify-content:space-between; align-items:center; padding:22px 8%; background:#fff; box-shadow:0 1px 6px rgba(0,0,0,0.06); position:sticky; top:0; z-index:10; }
+  .logo { font-weight:800; font-size:24px; color:#2b3a7a; }
+  .nav-cta { background:#2b3a7a; color:#fff; padding:12px 22px; border-radius:8px; font-weight:700; font-size:15px; text-decoration:none; }
+
+  .hero { background: linear-gradient(160deg, #1d2b64, #2b3a7a 55%, #3949ab); color:#fff; padding:70px 8% 90px; display:flex; align-items:center; gap:60px; }
+  .hero-text { flex:1.2; }
+  .kicker { text-transform:uppercase; letter-spacing:1.5px; font-weight:700; font-size:14px; opacity:.8; margin-bottom:16px; }
+  .hero h1 { font-size:44px; line-height:1.2; font-weight:800; margin-bottom:22px; }
+  .hero h1 .hl { background:rgba(255,255,255,0.22); padding:2px 10px; border-radius:8px; }
+  .hero p { font-size:19px; opacity:.92; line-height:1.6; margin-bottom:34px; max-width:520px; }
+  .btn-primary { background:#fff; color:#1d2b64; padding:18px 32px; border-radius:10px; font-weight:800; font-size:17px; border:none; cursor:pointer; box-shadow:0 6px 20px rgba(0,0,0,0.25); }
+  .hero-form { flex:1; background:#fff; color:#16213a; border-radius:16px; padding:34px; box-shadow:0 20px 50px rgba(0,0,0,0.25); }
+  .hero-form h3 { font-size:20px; margin-bottom:6px; font-weight:800; }
+  .hero-form p.sub { font-size:14px; color:#666; margin-bottom:20px; }
+  .field { margin-bottom:14px; }
+  .field label { font-size:13px; font-weight:700; display:block; margin-bottom:6px; }
+  .field input, .field select { width:100%; padding:12px 14px; border:1px solid #ddd; border-radius:8px; font-size:15px; }
+  .form-submit { width:100%; background:#2b3a7a; color:#fff; padding:15px; border:none; border-radius:8px; font-weight:800; font-size:16px; margin-top:8px; cursor:pointer; }
+  .trust { font-size:12px; color:#888; text-align:center; margin-top:12px; }
+
+  .stat-bar { background:#f4f6fb; padding:34px 8%; display:flex; justify-content:space-around; text-align:center; flex-wrap:wrap; gap:20px; }
+  .stat b { display:block; font-size:30px; color:#2b3a7a; font-weight:800; }
+  .stat span { font-size:13px; color:#555; }
+
+  .section { padding:70px 8%; max-width:1200px; margin:0 auto; }
+  .section h2 { font-size:32px; font-weight:800; margin-bottom:14px; text-align:center; }
+  .section p.lead { text-align:center; color:#555; font-size:17px; max-width:640px; margin:0 auto 46px; }
+
+  .pain-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:26px; }
+  .pain-card { background:#fff; border:1px solid #eee; border-radius:14px; padding:28px; box-shadow:0 4px 16px rgba(0,0,0,0.04); }
+  .pain-card .icon { font-size:30px; margin-bottom:14px; }
+  .pain-card h4 { font-size:18px; margin-bottom:8px; }
+  .pain-card p { font-size:14px; color:#666; line-height:1.5; }
+
+  .testimonial { background:#16213a; color:#fff; padding:70px 8%; text-align:center; }
+  .testimonial blockquote { font-size:26px; font-weight:600; max-width:760px; margin:0 auto 26px; line-height:1.4; }
+  .testimonial .author { font-size:14px; opacity:.75; }
+
+  .final-cta { background: linear-gradient(160deg,#0f5132,#1e8a55); color:#fff; text-align:center; padding:70px 8%; }
+  .final-cta h2 { font-size:32px; margin-bottom:16px; font-weight:800; }
+  .final-cta p { font-size:17px; opacity:.9; margin-bottom:30px; }
+
+  footer { padding:30px 8%; text-align:center; font-size:12px; color:#999; }
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="logo">isaac</div>
+  <a class="nav-cta" href="#form">Simular agora</a>
+</div>
+
+<section class="hero">
+  <div class="hero-text">
+    <div class="kicker">Gestão financeira para escolas particulares</div>
+    <h1>Sua escola está entre os <span class="hl">19,6%</span> que perdem dinheiro com inadimplência todo mês?</h1>
+    <p>A maioria das escolas particulares no Brasil opera com uma incerteza enorme na receita. Inadimplência, evasão e renegociações fazem o caixa variar todo mês — e sem previsibilidade, fica impossível planejar contratação, expansão ou investimento.</p>
+    <button class="btn-primary" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">Quero receita garantida →</button>
+  </div>
+  <div class="hero-form" id="form">
+    <h3>Simule sua Receita Garantida</h3>
+    <p class="sub">Preencha e um especialista te retorna em até 1 dia útil.</p>
+    <div class="field"><label>Nome</label><input type="text" placeholder="Seu nome"></div>
+    <div class="field"><label>E-mail</label><input type="email" placeholder="seu@email.com"></div>
+    <div class="field"><label>WhatsApp</label><input type="text" placeholder="(11) 90000-0000"></div>
+    <div class="field"><label>Nº de alunos matriculados</label>
+      <select><option>Selecione</option><option>Até 150</option><option>151 a 400</option><option>401 a 800</option><option>800+</option></select>
+    </div>
+    <button class="form-submit">Simular receita garantida</button>
+    <div class="trust">🔒 Seus dados estão seguros. Sem compromisso.</div>
+  </div>
+</section>
+
+<div class="stat-bar">
+  <div class="stat"><b>2.000+</b><span>escolas parceiras</span></div>
+  <div class="stat"><b>650 mil</b><span>alunos impactados</span></div>
+  <div class="stat"><b>19,6%</b><span>inadimplência média no Brasil (2025)</span></div>
+  <div class="stat"><b>100%</b><span>da mensalidade garantida todo mês</span></div>
+</div>
+
+<section class="section">
+  <h2>Você reconhece essas dores?</h2>
+  <p class="lead">A gente sabe exatamente o que passa pela cabeça de quem gere uma escola particular hoje.</p>
+  <div class="pain-grid">
+    <div class="pain-card"><div class="icon">💸</div><h4>Caixa imprevisível</h4><p>O caixa varia todo mês e trava o planejamento de investimento, contratação e expansão.</p></div>
+    <div class="pain-card"><div class="icon">📞</div><h4>Você virou o cobrador</h4><p>Cobrar as famílias desgasta a relação pedagógica que você construiu com tanto cuidado.</p></div>
+    <div class="pain-card"><div class="icon">📉</div><h4>Medo da evasão</h4><p>Dificuldades financeiras das famílias colocam em risco a permanência dos alunos.</p></div>
+  </div>
+</section>
+
+<section class="testimonial">
+  <blockquote>"Hoje a gente consegue focar melhor e usufruir um tempo para o que realmente importa."</blockquote>
+  <div class="author">— Diretora de escola parceira isaac</div>
+</section>
+
+<section class="final-cta">
+  <h2>Previsibilidade financeira para sua escola crescer sem sustos</h2>
+  <p>Escolas parceiras já garantem 100% do recebimento todo mês. Você também pode ter esse controle.</p>
+  <button class="btn-primary" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">Peça sua simulação gratuita</button>
+</section>
+
+<footer>Mockup de landing page para fins de planejamento de campanha — isaac (simulação de case, Módulo 4 La Masia).</footer>
+
+</body>
+</html>
